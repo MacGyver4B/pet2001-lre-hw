@@ -1,0 +1,12 @@
+# Zeilenenden: Standard LF, Windows-Dateien CRLF
+# (Übersicht: docufolder vice-busgeraete/zeilenenden.md)
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.sln text eol=crlf
+*.vcxproj* text eol=crlf
+
+# KiCad-Dateien bleiben wie geliefert (CRLF)
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
